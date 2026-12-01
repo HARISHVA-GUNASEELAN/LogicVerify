@@ -1,0 +1,44 @@
+# Maven build output
+target/
+
+# Compiled Java files
+*.class
+
+# Packaged applications
+*.jar
+*.war
+*.ear
+
+# VS Code configuration
+.vscode/
+
+# IntelliJ IDEA configuration
+.idea/
+*.iml
+
+# Eclipse configuration
+.project
+.classpath
+.settings/
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# macOS system files
+.DS_Store
+
+# Local generated reports
+/reports/
+
+# Environment configuration
+.env
+.env.local
